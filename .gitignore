@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+fresh/
+out-bg*/
+.DS_Store

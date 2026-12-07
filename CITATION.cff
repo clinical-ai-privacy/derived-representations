@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or data set, please cite the article below."
+title: "Synthetic record set, generator and checker for adaptive anonymization of medical records by recipients' access rights"
+version: 1.0.0
+date-released: 2026-12-07
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: Zamroz
+    given-names: Pavlo
+    affiliation: "Department of Electronic Computing Machines, Lviv Polytechnic National University"
+  - family-names: Oleksyak
+    given-names: Kateryna
+    affiliation: "St. Paraskeva Medical Center"
+keywords:
+  - de-identification
+  - synthetic data
+  - electronic health records
+preferred-citation:
+  type: article
+  title: "A Method of Adaptive Anonymization of Medical Records Based on Derived Representations According to Recipients' Access Rights"
+  authors:
+    - family-names: Zamroz
+      given-names: Pavlo
+    - family-names: Oleksyak
+      given-names: Kateryna
+  journal: "Electronics and Information Technologies"
+  year: 2026

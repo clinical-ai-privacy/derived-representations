@@ -1,0 +1,144 @@
+{
+  "seed": 20260927,
+  "generated": "2026-09-27",
+  "stigmatised": [
+    "p-06",
+    "p-03",
+    "p-12",
+    "p-08"
+  ],
+  "rare_constellations": [
+    "p-11",
+    "p-07",
+    "p-10"
+  ],
+  "two_institutions": [
+    "p-02",
+    "p-05",
+    "p-09",
+    "p-11"
+  ],
+  "divergent_medications": [
+    {
+      "patient": "p-02",
+      "a": "st-9001",
+      "b": "st-9002"
+    },
+    {
+      "patient": "p-05",
+      "a": "st-9003",
+      "b": "st-9004"
+    },
+    {
+      "patient": "p-09",
+      "a": "st-9005",
+      "b": "st-9006"
+    },
+    {
+      "patient": "p-11",
+      "a": "st-9007",
+      "b": "st-9008"
+    }
+  ],
+  "contradictory_allergies": [
+    {
+      "patient": "p-02",
+      "a": "st-9501",
+      "b": "st-9502"
+    },
+    {
+      "patient": "p-09",
+      "a": "st-9503",
+      "b": "st-9504"
+    },
+    {
+      "patient": "p-11",
+      "a": "st-9505",
+      "b": "st-9506"
+    }
+  ],
+  "duplicate_events": [
+    {
+      "patient": "p-08",
+      "a": "st-9601",
+      "b": "st-9602"
+    },
+    {
+      "patient": "p-09",
+      "a": "st-9603",
+      "b": "st-9604"
+    },
+    {
+      "patient": "p-10",
+      "a": "st-9605",
+      "b": "st-9606"
+    },
+    {
+      "patient": "p-01",
+      "a": "st-9607",
+      "b": "st-9608"
+    },
+    {
+      "patient": "p-03",
+      "a": "st-9609",
+      "b": "st-9610"
+    },
+    {
+      "patient": "p-07",
+      "a": "st-9611",
+      "b": "st-9612"
+    }
+  ],
+  "miscoded": [
+    "st-1114",
+    "st-1102",
+    "st-0305",
+    "st-0769",
+    "st-1105",
+    "st-0224",
+    "st-0333",
+    "st-0052",
+    "st-0512",
+    "st-0497"
+  ],
+  "scans": [
+    "d-0067",
+    "d-0032",
+    "d-0145",
+    "d-0081",
+    "d-0020",
+    "d-0007",
+    "d-0036",
+    "d-0009",
+    "d-0023",
+    "d-0157",
+    "d-0058",
+    "d-0074"
+  ],
+  "unsupported": [
+    "st-0325",
+    "st-0476",
+    "st-0519",
+    "st-0606",
+    "st-0775",
+    "st-0807",
+    "st-0896",
+    "st-0994"
+  ],
+  "sole_source": [
+    "d-0031",
+    "d-0053",
+    "d-0082",
+    "d-0128",
+    "d-0164"
+  ],
+  "uncoded_share": 0.186,
+  "counts": {
+    "patients": 12,
+    "statements": 1165,
+    "uncoded": 217,
+    "documents": 170,
+    "bindings": 1157,
+    "questions": 30
+  }
+}

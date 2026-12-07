@@ -1,0 +1,119 @@
+{
+  "model": "urchade/gliner_multi_pii-v1",
+  "threshold": 0.5,
+  "window": 200,
+  "documents": 170,
+  "true_occurrences": 1360,
+  "detected": 1177,
+  "missed": 183,
+  "spurious": 56,
+  "recall": 0.8654,
+  "precision": 0.9546,
+  "f1": 0.9078,
+  "seconds": 337.1,
+  "per_field": {
+    "surname": {
+      "truth": 170,
+      "found": 117,
+      "recall": 0.6882,
+      "ci": [
+        61.5,
+        75.3
+      ]
+    },
+    "given": {
+      "truth": 170,
+      "found": 117,
+      "recall": 0.6882,
+      "ci": [
+        61.5,
+        75.3
+      ]
+    },
+    "patronymic": {
+      "truth": 170,
+      "found": 117,
+      "recall": 0.6882,
+      "ci": [
+        61.5,
+        75.3
+      ]
+    },
+    "rnokpp": {
+      "truth": 170,
+      "found": 169,
+      "recall": 0.9941,
+      "ci": [
+        96.7,
+        99.9
+      ]
+    },
+    "birth": {
+      "truth": 170,
+      "found": 170,
+      "recall": 1.0,
+      "ci": [
+        97.8,
+        100.0
+      ]
+    },
+    "city": {
+      "truth": 170,
+      "found": 170,
+      "recall": 1.0,
+      "ci": [
+        97.8,
+        100.0
+      ]
+    },
+    "address": {
+      "truth": 170,
+      "found": 170,
+      "recall": 1.0,
+      "ci": [
+        97.8,
+        100.0
+      ]
+    },
+    "institution": {
+      "truth": 170,
+      "found": 147,
+      "recall": 0.8647,
+      "ci": [
+        80.5,
+        90.8
+      ]
+    }
+  },
+  "recall_ci": [
+    84.6,
+    88.3
+  ],
+  "precision_ci": [
+    94.1,
+    96.5
+  ],
+  "dev_documents": 20,
+  "split": {
+    "dev": {
+      "tp": 148,
+      "fn": 12,
+      "fp": 8,
+      "recall": 0.925,
+      "recall_ci": [
+        87.3,
+        95.7
+      ]
+    },
+    "held_out": {
+      "tp": 1029,
+      "fn": 171,
+      "fp": 48,
+      "recall": 0.8575,
+      "recall_ci": [
+        83.7,
+        87.6
+      ]
+    }
+  }
+}

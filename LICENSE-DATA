@@ -1,0 +1,14 @@
+Synthetic data set: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Pavlo Zamroz, Kateryna Oleksyak
+
+The synthetic record set and outputs in out/ and results/, and the vocabularies and
+templates in vocab.uk.json, are licensed under the Creative Commons Attribution 4.0
+International License. You are free to share and adapt this material for any purpose,
+provided you give appropriate credit, provide a link to the license, and indicate if
+changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/
+
+The source code (*.py) is licensed separately under the MIT License; see LICENSE.

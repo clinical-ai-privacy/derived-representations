@@ -1,0 +1,4 @@
+# needed only for deid.py and deid_perdoc.py (generate.py, checks.py, stats.py: standard library)
+gliner==0.2.26
+torch==2.8.0
+transformers==4.57.6

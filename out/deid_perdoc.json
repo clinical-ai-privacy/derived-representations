@@ -1,0 +1,7145 @@
+{
+ "seconds": 221.8,
+ "rows": [
+  {
+   "doc": "d-0001",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 456,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0002",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 408,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0003",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 373,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0004",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 304,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0005",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 197,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0006",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 506,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0007",
+   "patient": "p-01",
+   "kind": "scan",
+   "chars": 377,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0008",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 384,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0009",
+   "patient": "p-01",
+   "kind": "scan",
+   "chars": 460,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0010",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 383,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0011",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 344,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0012",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 518,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0013",
+   "patient": "p-01",
+   "kind": "note",
+   "chars": 379,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0014",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 370,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0015",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 353,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0016",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 354,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0017",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 376,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0018",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 339,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0019",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 204,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0020",
+   "patient": "p-02",
+   "kind": "scan",
+   "chars": 511,
+   "part": "dev",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0021",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 461,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0022",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 400,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0023",
+   "patient": "p-02",
+   "kind": "scan",
+   "chars": 425,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0024",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 337,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0025",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 381,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0026",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 184,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0027",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 507,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0028",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 505,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0029",
+   "patient": "p-02",
+   "kind": "note",
+   "chars": 363,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0030",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 403,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0031",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 433,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0032",
+   "patient": "p-03",
+   "kind": "scan",
+   "chars": 364,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0033",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 204,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0034",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 210,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0035",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 441,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0036",
+   "patient": "p-03",
+   "kind": "scan",
+   "chars": 330,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0037",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 362,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0038",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 312,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0039",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 296,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0040",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 341,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0041",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 322,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0042",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 354,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0043",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 300,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0044",
+   "patient": "p-03",
+   "kind": "note",
+   "chars": 338,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0045",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 380,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0046",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 382,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0047",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 456,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0048",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 397,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0049",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 360,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0050",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 371,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0051",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 345,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0052",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 350,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0053",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 298,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0054",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 294,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0055",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 337,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0056",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 385,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0057",
+   "patient": "p-04",
+   "kind": "note",
+   "chars": 481,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0058",
+   "patient": "p-05",
+   "kind": "scan",
+   "chars": 363,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0059",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 357,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0060",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 496,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0061",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 365,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0062",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 199,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0063",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 348,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0064",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 349,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0065",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 381,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0066",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 341,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0067",
+   "patient": "p-05",
+   "kind": "scan",
+   "chars": 365,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0068",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 326,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0069",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 334,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     0
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0070",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 366,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0071",
+   "patient": "p-05",
+   "kind": "note",
+   "chars": 198,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0072",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 464,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0073",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 330,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0074",
+   "patient": "p-06",
+   "kind": "scan",
+   "chars": 517,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0075",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 522,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0076",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 410,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0077",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 340,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0078",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 337,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0079",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 342,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0080",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 490,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0081",
+   "patient": "p-06",
+   "kind": "scan",
+   "chars": 476,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0082",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 378,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0083",
+   "patient": "p-06",
+   "kind": "note",
+   "chars": 390,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0084",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 401,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0085",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 390,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0086",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 378,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0087",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 414,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0088",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 362,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0089",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 464,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0090",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 211,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0091",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 190,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0092",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 442,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0093",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 380,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0094",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 450,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0095",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 366,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0096",
+   "patient": "p-07",
+   "kind": "note",
+   "chars": 470,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0097",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 437,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0098",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 408,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0099",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 351,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0100",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 346,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0101",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 361,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0102",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 198,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0103",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 311,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0104",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 321,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0105",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 458,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0106",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 345,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0107",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 447,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0108",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 330,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0109",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 429,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0110",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 325,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 2
+  },
+  {
+   "doc": "d-0111",
+   "patient": "p-08",
+   "kind": "note",
+   "chars": 401,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0112",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 417,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0113",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 503,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0114",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 203,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0115",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 207,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0116",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 340,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0117",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 223,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0118",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 473,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0119",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 457,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0120",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 370,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0121",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 197,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0122",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 352,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0123",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 383,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0124",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 364,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0125",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 201,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0126",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 332,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0127",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 185,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0128",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 390,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0129",
+   "patient": "p-09",
+   "kind": "note",
+   "chars": 363,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0130",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 364,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0131",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 369,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0132",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 514,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0133",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 531,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0134",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 390,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0135",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 539,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0136",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 212,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0137",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 208,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0138",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 376,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0139",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 341,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0140",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 331,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0141",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 256,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0142",
+   "patient": "p-10",
+   "kind": "note",
+   "chars": 357,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0143",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 314,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0144",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 356,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0145",
+   "patient": "p-11",
+   "kind": "scan",
+   "chars": 321,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0146",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 335,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0147",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 455,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0148",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 281,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0149",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 208,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0150",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 389,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0151",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 199,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0152",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 357,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0153",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 406,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0154",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 499,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0155",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 334,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0156",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 184,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0157",
+   "patient": "p-11",
+   "kind": "scan",
+   "chars": 410,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0158",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 194,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 0
+  },
+  {
+   "doc": "d-0159",
+   "patient": "p-11",
+   "kind": "note",
+   "chars": 444,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     0
+    ],
+    "surname": [
+     1,
+     0
+    ],
+    "given": [
+     1,
+     0
+    ],
+    "patronymic": [
+     1,
+     0
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0160",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 393,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0161",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 340,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0162",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 380,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0163",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 386,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0164",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 362,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0165",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 468,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0166",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 348,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0167",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 356,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0168",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 507,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0169",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 367,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  },
+  {
+   "doc": "d-0170",
+   "patient": "p-12",
+   "kind": "note",
+   "chars": 329,
+   "part": "held_out",
+   "fields": {
+    "institution": [
+     1,
+     1
+    ],
+    "surname": [
+     1,
+     1
+    ],
+    "given": [
+     1,
+     1
+    ],
+    "patronymic": [
+     1,
+     1
+    ],
+    "rnokpp": [
+     1,
+     1
+    ],
+    "birth": [
+     1,
+     1
+    ],
+    "city": [
+     1,
+     1
+    ],
+    "address": [
+     1,
+     1
+    ]
+   },
+   "spurious": 1
+  }
+ ]
+}

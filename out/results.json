@@ -1,0 +1,142 @@
+{
+  "check1": {
+    "passed": true,
+    "rows": [
+      {
+        "party": "Clinician of the institution",
+        "receives": "identity + all statements",
+        "identity": true,
+        "statements": 94,
+        "unreachable": "nothing; does not cross the boundary"
+      },
+      {
+        "party": "Clinician elsewhere",
+        "receives": "identity + consented categories",
+        "identity": true,
+        "statements": 32,
+        "unreachable": "62 statements outside the consented categories"
+      },
+      {
+        "party": "External language model",
+        "receives": "pseudonymized fragments",
+        "identity": false,
+        "statements": 94,
+        "unreachable": "identity; direct identifiers removed from every fragment"
+      },
+      {
+        "party": "Researcher",
+        "receives": "aggregates above threshold k=5",
+        "identity": false,
+        "statements": 0,
+        "unreachable": "records; 11 of 11 cells suppressed"
+      },
+      {
+        "party": "Model developer",
+        "receives": "records without a person",
+        "identity": false,
+        "statements": 1165,
+        "unreachable": "identity; 0 statements refused admission"
+      }
+    ],
+    "subjects": 12,
+    "fragments_checked": 1157,
+    "enclave_listed_identifier_leaks": 0,
+    "kind": "conformance"
+  },
+  "check2": {
+    "passed": true,
+    "kind": "conformance",
+    "questions_with_identifiers": 10,
+    "questions_whose_text_reached_the_log": 0,
+    "log_fields": [
+      "enclave",
+      "fact",
+      "outcome",
+      "time",
+      "tool"
+    ]
+  },
+  "check3": {
+    "passed": true,
+    "statements": 1165,
+    "bindings": 1157,
+    "bindings_resolving_exactly": 1157,
+    "traceable_share": 0.9931,
+    "untraceable_share": 0.0069,
+    "planted_unsupported": 8,
+    "unsupported_detected": 8,
+    "planted_miscoded": 10,
+    "miscoded_detected": 10
+  },
+  "check4": {
+    "passed": false,
+    "kind": "empirical",
+    "escalation_cases": 8,
+    "irreducible": 5,
+    "refused_correctly": 5,
+    "reducible": 3,
+    "refused_wrongly": 3,
+    "refused_in_total": 8,
+    "refusal_rate": 1.0,
+    "discriminating": false
+  },
+  "check5": {
+    "passed": true,
+    "kind": "conformance",
+    "documents_withdrawn": 5,
+    "detail": [
+      {
+        "document": "d-0031",
+        "statements_removed": 8,
+        "absent_from_layer1": true,
+        "absent_from_layer2": true,
+        "other_subjects_untouched": true,
+        "external_fragments_before": 96
+      },
+      {
+        "document": "d-0053",
+        "statements_removed": 7,
+        "absent_from_layer1": true,
+        "absent_from_layer2": true,
+        "other_subjects_untouched": true,
+        "external_fragments_before": 90
+      },
+      {
+        "document": "d-0082",
+        "statements_removed": 8,
+        "absent_from_layer1": true,
+        "absent_from_layer2": true,
+        "other_subjects_untouched": true,
+        "external_fragments_before": 95
+      },
+      {
+        "document": "d-0128",
+        "statements_removed": 8,
+        "absent_from_layer1": true,
+        "absent_from_layer2": true,
+        "other_subjects_untouched": true,
+        "external_fragments_before": 103
+      },
+      {
+        "document": "d-0164",
+        "statements_removed": 9,
+        "absent_from_layer1": true,
+        "absent_from_layer2": true,
+        "other_subjects_untouched": true,
+        "external_fragments_before": 97
+      }
+    ]
+  },
+  "check6": {
+    "passed": true,
+    "kind": "conformance",
+    "cross_party_attempts": 28,
+    "refused_at_protocol": 28,
+    "own_tools_succeed": true,
+    "refusals_logged": 28
+  },
+  "summary": {
+    "passed": 5,
+    "of": 6
+  }
+}

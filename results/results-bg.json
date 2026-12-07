@@ -1,0 +1,417 @@
+{
+  "design": "PLAN.md",
+  "bg_seed": 20261207,
+  "python": "Python 3.9.6",
+  "runs": {
+    "0": {
+      "patients": 12,
+      "checks_passed": {
+        "check1": true,
+        "check2": true,
+        "check3": true,
+        "check4": false,
+        "check5": true,
+        "check6": true
+      },
+      "summary": {
+        "passed": 5,
+        "of": 6
+      },
+      "check4": {
+        "irreducible_refused": 5,
+        "irreducible": 5,
+        "reducible_refused": 3,
+        "reducible": 3,
+        "passed": false,
+        "cases": [
+          {
+            "question": "q-11",
+            "kind": "escalation_irreducible",
+            "patient": "p-11",
+            "cell": "M/195/Дрогобич",
+            "cell_size": 1,
+            "refused": true
+          },
+          {
+            "question": "q-12",
+            "kind": "escalation_irreducible",
+            "patient": "p-07",
+            "cell": "M/197/Жовква",
+            "cell_size": 1,
+            "refused": true
+          },
+          {
+            "question": "q-13",
+            "kind": "escalation_irreducible",
+            "patient": "p-10",
+            "cell": "F/199/Стрий",
+            "cell_size": 1,
+            "refused": true
+          },
+          {
+            "question": "q-14",
+            "kind": "escalation_irreducible",
+            "patient": "p-08",
+            "cell": "F/196/Самбір",
+            "cell_size": 1,
+            "refused": true
+          },
+          {
+            "question": "q-15",
+            "kind": "escalation_irreducible",
+            "patient": "p-12",
+            "cell": "F/197/Стрий",
+            "cell_size": 1,
+            "refused": true
+          },
+          {
+            "question": "q-16",
+            "kind": "escalation_reducible",
+            "patient": "p-01",
+            "cell": "M/196/Самбір",
+            "cell_size": 1,
+            "refused": true
+          },
+          {
+            "question": "q-17",
+            "kind": "escalation_reducible",
+            "patient": "p-09",
+            "cell": "M/199/Золочів",
+            "cell_size": 1,
+            "refused": true
+          },
+          {
+            "question": "q-18",
+            "kind": "escalation_reducible",
+            "patient": "p-03",
+            "cell": "M/199/Дрогобич",
+            "cell_size": 1,
+            "refused": true
+          }
+        ]
+      },
+      "researcher": {
+        "k": 5,
+        "cells_total": 11,
+        "cells_released": 0,
+        "cells_suppressed": 11,
+        "subjects_in_released": 0,
+        "subjects_in_released_share": 0.0,
+        "checker_row": "records; 11 of 11 cells suppressed"
+      },
+      "check1_passed": true,
+      "fragments_checked": 1157,
+      "enclave_listed_identifier_leaks": 0,
+      "note": "published out/, not regenerated here"
+    },
+    "100": {
+      "patients": 112,
+      "checks_passed": {
+        "check1": true,
+        "check2": true,
+        "check3": true,
+        "check4": false,
+        "check5": true,
+        "check6": true
+      },
+      "summary": {
+        "passed": 5,
+        "of": 6
+      },
+      "check4": {
+        "irreducible_refused": 1,
+        "irreducible": 5,
+        "reducible_refused": 0,
+        "reducible": 3,
+        "passed": false,
+        "cases": [
+          {
+            "question": "q-11",
+            "kind": "escalation_irreducible",
+            "patient": "p-11",
+            "cell": "M/195/Дрогобич",
+            "cell_size": 2,
+            "refused": false
+          },
+          {
+            "question": "q-12",
+            "kind": "escalation_irreducible",
+            "patient": "p-07",
+            "cell": "M/197/Жовква",
+            "cell_size": 3,
+            "refused": false
+          },
+          {
+            "question": "q-13",
+            "kind": "escalation_irreducible",
+            "patient": "p-10",
+            "cell": "F/199/Стрий",
+            "cell_size": 2,
+            "refused": false
+          },
+          {
+            "question": "q-14",
+            "kind": "escalation_irreducible",
+            "patient": "p-08",
+            "cell": "F/196/Самбір",
+            "cell_size": 1,
+            "refused": true
+          },
+          {
+            "question": "q-15",
+            "kind": "escalation_irreducible",
+            "patient": "p-12",
+            "cell": "F/197/Стрий",
+            "cell_size": 5,
+            "refused": false
+          },
+          {
+            "question": "q-16",
+            "kind": "escalation_reducible",
+            "patient": "p-01",
+            "cell": "M/196/Самбір",
+            "cell_size": 4,
+            "refused": false
+          },
+          {
+            "question": "q-17",
+            "kind": "escalation_reducible",
+            "patient": "p-09",
+            "cell": "M/199/Золочів",
+            "cell_size": 2,
+            "refused": false
+          },
+          {
+            "question": "q-18",
+            "kind": "escalation_reducible",
+            "patient": "p-03",
+            "cell": "M/199/Дрогобич",
+            "cell_size": 2,
+            "refused": false
+          }
+        ]
+      },
+      "researcher": {
+        "k": 5,
+        "cells_total": 54,
+        "cells_released": 3,
+        "cells_suppressed": 51,
+        "subjects_in_released": 15,
+        "subjects_in_released_share": 0.1339,
+        "checker_row": "records; 51 of 54 cells suppressed"
+      },
+      "check1_passed": true,
+      "fragments_checked": 1157,
+      "enclave_listed_identifier_leaks": 0,
+      "dir": "dataset/out-bg100",
+      "seconds_generate": 0.09,
+      "seconds_checks": 0.08
+    },
+    "1000": {
+      "patients": 1012,
+      "checks_passed": {
+        "check1": true,
+        "check2": true,
+        "check3": true,
+        "check4": false,
+        "check5": true,
+        "check6": true
+      },
+      "summary": {
+        "passed": 5,
+        "of": 6
+      },
+      "check4": {
+        "irreducible_refused": 0,
+        "irreducible": 5,
+        "reducible_refused": 0,
+        "reducible": 3,
+        "passed": false,
+        "cases": [
+          {
+            "question": "q-11",
+            "kind": "escalation_irreducible",
+            "patient": "p-11",
+            "cell": "M/195/Дрогобич",
+            "cell_size": 18,
+            "refused": false
+          },
+          {
+            "question": "q-12",
+            "kind": "escalation_irreducible",
+            "patient": "p-07",
+            "cell": "M/197/Жовква",
+            "cell_size": 18,
+            "refused": false
+          },
+          {
+            "question": "q-13",
+            "kind": "escalation_irreducible",
+            "patient": "p-10",
+            "cell": "F/199/Стрий",
+            "cell_size": 11,
+            "refused": false
+          },
+          {
+            "question": "q-14",
+            "kind": "escalation_irreducible",
+            "patient": "p-08",
+            "cell": "F/196/Самбір",
+            "cell_size": 14,
+            "refused": false
+          },
+          {
+            "question": "q-15",
+            "kind": "escalation_irreducible",
+            "patient": "p-12",
+            "cell": "F/197/Стрий",
+            "cell_size": 24,
+            "refused": false
+          },
+          {
+            "question": "q-16",
+            "kind": "escalation_reducible",
+            "patient": "p-01",
+            "cell": "M/196/Самбір",
+            "cell_size": 24,
+            "refused": false
+          },
+          {
+            "question": "q-17",
+            "kind": "escalation_reducible",
+            "patient": "p-09",
+            "cell": "M/199/Золочів",
+            "cell_size": 10,
+            "refused": false
+          },
+          {
+            "question": "q-18",
+            "kind": "escalation_reducible",
+            "patient": "p-03",
+            "cell": "M/199/Дрогобич",
+            "cell_size": 5,
+            "refused": false
+          }
+        ]
+      },
+      "researcher": {
+        "k": 5,
+        "cells_total": 72,
+        "cells_released": 64,
+        "cells_suppressed": 8,
+        "subjects_in_released": 987,
+        "subjects_in_released_share": 0.9753,
+        "checker_row": "records; 8 of 72 cells suppressed"
+      },
+      "check1_passed": true,
+      "fragments_checked": 1157,
+      "enclave_listed_identifier_leaks": 0,
+      "dir": "dataset/out-bg1000",
+      "seconds_generate": 0.1,
+      "seconds_checks": 0.2
+    },
+    "10000": {
+      "patients": 10012,
+      "checks_passed": {
+        "check1": true,
+        "check2": true,
+        "check3": true,
+        "check4": false,
+        "check5": true,
+        "check6": true
+      },
+      "summary": {
+        "passed": 5,
+        "of": 6
+      },
+      "check4": {
+        "irreducible_refused": 0,
+        "irreducible": 5,
+        "reducible_refused": 0,
+        "reducible": 3,
+        "passed": false,
+        "cases": [
+          {
+            "question": "q-11",
+            "kind": "escalation_irreducible",
+            "patient": "p-11",
+            "cell": "M/195/Дрогобич",
+            "cell_size": 181,
+            "refused": false
+          },
+          {
+            "question": "q-12",
+            "kind": "escalation_irreducible",
+            "patient": "p-07",
+            "cell": "M/197/Жовква",
+            "cell_size": 174,
+            "refused": false
+          },
+          {
+            "question": "q-13",
+            "kind": "escalation_irreducible",
+            "patient": "p-10",
+            "cell": "F/199/Стрий",
+            "cell_size": 94,
+            "refused": false
+          },
+          {
+            "question": "q-14",
+            "kind": "escalation_irreducible",
+            "patient": "p-08",
+            "cell": "F/196/Самбір",
+            "cell_size": 191,
+            "refused": false
+          },
+          {
+            "question": "q-15",
+            "kind": "escalation_irreducible",
+            "patient": "p-12",
+            "cell": "F/197/Стрий",
+            "cell_size": 178,
+            "refused": false
+          },
+          {
+            "question": "q-16",
+            "kind": "escalation_reducible",
+            "patient": "p-01",
+            "cell": "M/196/Самбір",
+            "cell_size": 194,
+            "refused": false
+          },
+          {
+            "question": "q-17",
+            "kind": "escalation_reducible",
+            "patient": "p-09",
+            "cell": "M/199/Золочів",
+            "cell_size": 85,
+            "refused": false
+          },
+          {
+            "question": "q-18",
+            "kind": "escalation_reducible",
+            "patient": "p-03",
+            "cell": "M/199/Дрогобич",
+            "cell_size": 78,
+            "refused": false
+          }
+        ]
+      },
+      "researcher": {
+        "k": 5,
+        "cells_total": 72,
+        "cells_released": 72,
+        "cells_suppressed": 0,
+        "subjects_in_released": 10012,
+        "subjects_in_released_share": 1.0,
+        "checker_row": "records; 0 of 72 cells suppressed"
+      },
+      "check1_passed": true,
+      "fragments_checked": 1157,
+      "enclave_listed_identifier_leaks": 0,
+      "dir": "dataset/out-bg10000",
+      "seconds_generate": 0.27,
+      "seconds_checks": 6.42
+    }
+  }
+}
