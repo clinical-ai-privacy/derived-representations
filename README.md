@@ -14,7 +14,7 @@ generator prints how many pass (it must print 0).
 | `checks.py` | the six checks of the paper (Table 4); deterministic, no language model; writes `results.json` into the data directory |
 | `deid.py` | identifier detection with GLiNER (`urchade/gliner_multi_pii-v1`) on the layer 0 documents; writes `out/deid.json` |
 | `deid_perdoc.py` | the same measurement with hits recorded per document; writes `out/deid_perdoc.json` |
-| `stats.py` | Wilson intervals, Fisher's exact test and the document-level permutation test reported in the paper |
+| `stats.py` | 95 % intervals for recall, precision and the share of documents whose patient name was found, by percentile bootstrap over patients (10,000 draws), and the per-patient table below |
 | `vocab.uk.json` | Ukrainian vocabularies and templates: 12 ICD-10 diagnoses (4 stigmatised), 8 ATC drugs, 6 laboratory tests, 4 allergies, 4 study conclusions, names, streets, 6 localities, 2 institutions, document header and question templates |
 | `out/` | the published set and the published outputs (`results.json`, `deid.json`, `deid_perdoc.json`) |
 | `results/` | summaries of the background-cohort runs: `results-bg.json` (N = 100, 1000, 10000) and `robustness-bg.json` (20 further draws per N) |
@@ -51,7 +51,7 @@ done
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python deid.py            # writes out/deid.json (overwrites the published copy)
 .venv/bin/python deid_perdoc.py     # writes out/deid_perdoc.json
-python3 stats.py                    # intervals, Fisher's exact test, permutation test
+python3 stats.py                    # intervals over patients, per-patient table
 ```
 
 Running `python3 generate.py` without `--out` regenerates `out/` in place (identical bytes).
@@ -64,6 +64,26 @@ documents or questions), drawn from the same distributions as the core patients:
 probability 0.5, birth year uniform over 1948-1994, locality uniform over the six in the
 vocabulary. Only the researcher channel (Check 1) and the Check 4 rule read them; the design
 was fixed before the runs.
+
+## Name detection per patient
+A patient's name is the same string in all of their documents, so documents are not
+independent and `stats.py` resamples patients. The twenty tuning documents belong to p-01
+and p-02; p-02 also has nine held-out documents, so the split is not by patient.
+
+| patient | documents | name found | part |
+|---|---|---|---|
+| p-01 | 13 | 9 | tuning |
+| p-02 | 16 | 15 | tuning + held-out |
+| p-03 | 15 | 10 | held-out |
+| p-04 | 13 | 13 | held-out |
+| p-05 | 14 | 3 | held-out |
+| p-06 | 12 | 11 | held-out |
+| p-07 | 13 | 5 | held-out |
+| p-08 | 15 | 15 | held-out |
+| p-09 | 18 | 2 | held-out |
+| p-10 | 13 | 13 | held-out |
+| p-11 | 17 | 10 | held-out |
+| p-12 | 11 | 11 | held-out |
 
 ## Notes
 - The reference implementation keeps all patients in one set of files, keyed by patient

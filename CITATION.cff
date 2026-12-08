@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software or data set, please cite the article below."
 title: "Synthetic record set, generator and checker for adaptive anonymization of medical records by recipients' access rights"
 version: 1.0.0
-date-released: 2026-12-07
+date-released: 2026-12-08
+repository-code: "https://github.com/clinical-ai-privacy/derived-representations"
 license:
   - MIT
   - CC-BY-4.0
@@ -10,9 +11,11 @@ authors:
   - family-names: Zamroz
     given-names: Pavlo
     affiliation: "Department of Electronic Computing Machines, Lviv Polytechnic National University"
+    orcid: "https://orcid.org/0009-0008-8722-5769"
   - family-names: Oleksyak
     given-names: Kateryna
     affiliation: "St. Paraskeva Medical Center"
+    orcid: "https://orcid.org/0009-0002-3083-2337"
 keywords:
   - de-identification
   - synthetic data

@@ -1,0 +1,13 @@
+{
+  "title": "Synthetic record set, generator and checker for adaptive anonymization of medical records by recipients' access rights",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {"name": "Zamroz, Pavlo", "affiliation": "Lviv Polytechnic National University", "orcid": "0009-0008-8722-5769"},
+    {"name": "Oleksyak, Kateryna", "affiliation": "St. Paraskeva Medical Center", "orcid": "0009-0002-3083-2337"}
+  ],
+  "description": "<p>Code and synthetic data for the article \"A Method of Adaptive Anonymization of Medical Records Based on Derived Representations According to Recipients' Access Rights\" (Electronics and Information Technologies). A seeded generator of a 12-patient synthetic record set in Ukrainian with planted defects, the six checks of the paper, runs with 100, 1000 and 10,000 background patients, identifier detection with GLiNER and the statistics reported in the paper. No real patient data.</p><p>Code: MIT (LICENSE). Synthetic data set and vocabularies: CC BY 4.0 (LICENSE-DATA).</p>",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": ["de-identification", "synthetic data", "electronic health records", "access control"]
+}
